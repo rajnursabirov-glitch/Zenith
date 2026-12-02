@@ -31,7 +31,7 @@ public class ESPRenderer {
             for (Entity e : mc.world.getEntities()) {
                 if (!(e instanceof LivingEntity le) || e == mc.player) continue;
                 Box box = le.getBoundingBox().offset(-cam.x, -cam.y, -cam.z);
-                WorldRenderer.drawBox(context.matrixStack(), lines, box, 1f, 0f, 0f, 1f);
+                net.minecraft.client.render.VertexRendering.drawBox(context.matrixStack(), lines, box, 1f, 0f, 0f, 1f);
             }
             provider.draw();
         });
